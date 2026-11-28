@@ -32,3 +32,6 @@ Roteador: `research` (porta de entrada para qualquer pesquisa; ele escolhe a esp
 | "lê esse PDF/livro/artigo a fundo", "me explica esse documento" | `deepread` |
 | "revisão de literatura", "artigos científicos sobre X" | `litreview` |
 | "patente", "alguém já inventou isso?", "anterioridade" | `patent` |
+| busca de artigos científicos com contagem de citações | `scientific-db-openalex-database`; medicina/biologia: `scientific-db-pubmed-database` |
+| "registro oficial de patente/marca nos EUA" | `scientific-db-uspto-database` (complementa `patent`; algumas consultas pedem chave de API) |
+| "esse artigo é confiável?", "avalia a qualidade desse estudo" | `scientific-thinking-scholar-evaluation` |
